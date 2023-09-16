@@ -1,0 +1,1 @@
+If you would like to install the modpack, go to this page on [the Additive website](https://additive.intergrav.xyz/downloads)
