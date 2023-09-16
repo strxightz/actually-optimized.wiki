@@ -1,6 +1,6 @@
 # Navigation
 
-- Home
+- [Home](https://github.com/strxightz/actually-optimized/wiki)
 - Installation
 - Post-install
 - Support or Issues?
