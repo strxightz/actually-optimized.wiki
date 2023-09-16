@@ -1,0 +1,1 @@
+This page contains a few things you can do after installing Actually Optimized to get better performance, better stability, etc. Some mods are already configured well enough to get improvements, so this guide will not include information about those. Depending on your system, you may or may not see an improvement, however on low-end systems you should notice an improvement.
