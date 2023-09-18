@@ -1,0 +1,1 @@
+If you encounter any issues or need assistance, join my helpful community on [Discord](https://discord.gg/vWu5kTrPqJ). We're dedicated to providing prompt support and addressing any concerns you may have. Together, we'll ensure that your experience remains smooth and enjoyable.
