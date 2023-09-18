@@ -5,6 +5,7 @@ This page contains a few things you can do after installing Actually Optimized t
 If you're looking to change the video settings but don't know how to get the best ones for you here is a guide of me explaining every "single" option 
 what does it mean, does it help with performance, and etc...
 
+
 <details>
 <summary>General Options</summary>
 
