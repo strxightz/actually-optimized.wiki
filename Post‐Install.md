@@ -13,7 +13,7 @@ it's not done yet!
 
 
 <details>
-<summary>Quality</summary>
+<summary>Quality Options</summary>
 
 it's not done yet!
 
