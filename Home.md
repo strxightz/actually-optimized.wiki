@@ -5,5 +5,4 @@ Experience buttery-smooth gameplay, lightning-fast loading times, and a huge per
 
 >**Warning!** This pack is not done yet. Im still working on making it get the best Performance without having any issues and if you do find any issues or want to suggest something make sure to join my [Discord Server](https://discord.gg/vWu5kTrPqJ) and we will discuss about it there! Also make sure to download the latest release of this Modpack to avoid crashes, errors, etc...
 
-**Please use the sidebar to navigate**
-
+#### <small>Please use sidebar to navigate</small>
