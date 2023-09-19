@@ -22,3 +22,6 @@ it's not done yet!
 
 ## Other Resources.
 
+- [nvidium](https://modrinth.com/mod/nvidium) is a replacement rendering backend for sodium that uses nvidia only opengl extensions to increase fps by a significant amount. To use it, you need an nvidia 16+ series GPU. This mod is also incompatible with Iris when using shaders and will disable itself. The only reason this mod is not in the modpack is because not everyone has a Nvidia GPU
+
+- [No Chat Reports](https://modrinth.com/mod/no-chat-reports) is a mod strips cryptographic signatures that since 1.19 are attached to every message sent in the chat. Removingthem makes it impossible to track and associate your chat messages with your Minecraft andMicrosoft account.
