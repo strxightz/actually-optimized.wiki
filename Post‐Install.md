@@ -9,6 +9,9 @@ This page contains a few things you can do after installing Actually Optimized t
 
 - [Noxesium](https://modrinth.com/mod/noxesium) is a client-side mod that adds various features, bugfixes and performance improvements for specific situtations not covered by other optimization mods. The mod is developed by Noxcrew and contains certain features specifically intended to improve the experience on the MCC Island server and for participants of the MC Championship event.
 
+### VR Support
+You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. Not sure how it works on Oculus headsets because I don't own one, but I'm sure it works somewhat similar.
+
 ## What video settings should I use?
 If you're looking to change the video settings but don't know how to get the best ones for you here is a guide of me explaining every "single" option 
 what does it mean, does it help with performance, and etc...
