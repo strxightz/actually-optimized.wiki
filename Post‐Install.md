@@ -12,9 +12,6 @@ This page contains a few things you can do after installing Actually Optimized t
 ### VR Support
 You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. Not sure how it works on Oculus headsets because I don't own one, but I'm sure it works somewhat similar.
 
-## What video settings should I use?
-If you're looking to change the video settings but don't know how to get the best ones for you here is a guide of me explaining every "single" option 
-what does it mean, does it help with performance, and etc...
 
 <details>
 <summary>General Options</summary>
