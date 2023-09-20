@@ -10,6 +10,7 @@ This page contains a few things you can do after installing Actually Optimized t
 - [Noxesium](https://modrinth.com/mod/noxesium) is a client-side mod that adds various features, bugfixes and performance improvements for specific situtations not covered by other optimization mods. The mod is developed by Noxcrew and contains certain features specifically intended to improve the experience on the MCC Island server and for participants of the MC Championship event.
 
 ## What video settings should I use?
+By default, Actually Optimized does not change any of Minecraft's quality/graphics settings. Most people will do this already. If you haven't though, you should. This all depends on your system, so choose what works well for you. But if you don't know how here is a walktrough to the video settings. 
 
 <details>
 <summary>General Options</summary>
