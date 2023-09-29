@@ -29,7 +29,7 @@ it's not done yet!
 
 </details>
 
-## Optimized Java runtime and JVM flags
+## [Optimized Java runtime and JVM flags](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#optimized-java-runtime-and-jvm-flags)
 > **Warning!** This part of the post-install is meant for advanced users only! If you don't understand how to do this, then you should ignore this and stick with what you have now. I will not offer support for setting this up.
 
 For your JVM, I recommend the use of [GraalVM](https://www.graalvm.org/). It's the one I personally use and I have not had issues with it. After installing, in whatever your launcher you are using, set your Java runtime. After this, you should set your Java flags. You can get good flags from this very detailed [repository](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks) which also includes information about which JVM distribution you should choose, and more. These flags are a great improvement over the defaults.
