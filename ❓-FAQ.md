@@ -1,0 +1,5 @@
+## I want to add a mod!
+It's most likely that I already know about that mod, and I'm probably not going to be adding it. If you want to suggest a mod, you can open an issue right here or join my [Discord server](https://discord.gg/vWu5kTrPqJ). Make sure it follows the next requirements:
+
+- _It must be a optimization mod!_ Im looking after mods that optimizes the rendering, server code and etc... Im not looking for mods that adds additional stuff such as visual enhancements or QoL utilities. Mods that are good only in some scenarios are also not being considered (Clumps and FastLoad for example.) 
+- _It must keep the Vanilla experience._ As I said im not going to add any QoL features since this is a modpack to optimize performance not optifine. (If you're looking for a optifine alternative I advice you to check out [Additive](https://modrinth.com/modpack/additive))
