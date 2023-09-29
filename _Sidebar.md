@@ -1,5 +1,8 @@
 #  Navigation
 - [Home](https://github.com/strxightz/actually-optimized/wiki)
+- [Frequently Asked Questions](https://github.com/strxightz/actually-optimized/wiki/FAQ)
+  - [I want to add a mod!](https://github.com/strxightz/actually-optimized/wiki/FAQ#i-want-to-add-a-mod)
+  - []()
 - [Post-install](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install)
   - [What is This?](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#-what-is-this)
   - [Other Resources](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#other-resources)
