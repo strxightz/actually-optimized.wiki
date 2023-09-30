@@ -33,3 +33,5 @@ it's not done yet!
 For your JVM, I recommend the use of [GraalVM](https://www.graalvm.org/). It's the one I personally use and I have not had issues with it. After installing, in whatever your launcher you are using, set your Java runtime. After this, you should set your Java flags. You can get good flags from this very detailed [repository](https://github.com/brucethemoose/Minecraft-Performance-Flags-Benchmarks) which also includes information about which JVM distribution you should choose, and more. These flags are a great improvement over the defaults.
 
 For beginners, I recommend you install [Hone](https://hone.gg/), then go to the Games Tab and click on Minecraft. You should see a button saying _Apply This Tweak_ click on it. By doing this Hone will automatically install GraalVM and get the best JVM Flags for you. Hone has many more tweaks, you can enable them if you know what you are doing.
+
+<a href="https://ko-fi.com/V7V7CHHJV" rel="noopener nofollow ugc"><img src="https://wsrv.nl/?url=https%3A%2F%2Fko-fi.com%2Fimg%2Fgithubbutton_sm.svg&amp;n=-1" alt="ko-fi"></a>
