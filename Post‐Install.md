@@ -7,8 +7,6 @@ This page contains a few things you can do after installing Actually Optimized t
 
 - [No Chat Reports](https://modrinth.com/mod/no-chat-reports) is a mod strips cryptographic signatures that since 1.19 are attached to every message sent in the chat. Removing them makes it impossible to track and associate your chat messages with your Minecraft and Microsoft account. I won't add this to AO as this is not a optimization mod.
 
-- [Noxesium](https://modrinth.com/mod/noxesium) is a client-side mod that adds various features, bugfixes and performance improvements for specific situtations not covered by other optimization mods. The mod is developed by Noxcrew and contains certain features specifically intended to improve the experience on the MCC Island server and for participants of the MC Championship event.
-
 - [VulkanMod](https://modrinth.com/mod/vulkanmod) is a Minecraft mod that replaces Minecraft's OpenGL renderer with an optimized renderer that uses Vulkan API. **Warning!** You must have a GPU that supports Vulkan, for this mod to work. Some people report it performing better than Sodium on their hardware, and for some it's worse, so I advice you to try it and see. _Also, I am currently planning on making a modpack that uses [VulkanMod](https://modrinth.com/mod/vulkanmod) to optimize minecraft, but first I have to finish [Actually Optimized](https://modrinth.com/modpack/actually-optimised)._
 
 ## What video settings should I use?
