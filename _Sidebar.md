@@ -7,5 +7,5 @@
 - [Post-install](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install)
   - [What is This?](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#-what-is-this)
   - [Other Resources](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#other-resources)
-  - [Video Settings](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#change-the-video-settings)
+  - [Video Settings](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#what-video-settings-should-i-use)
   - [Java Runtime & JVM Flags](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#optimized-java-runtime-and-jvm-flags)
