@@ -1,4 +1,4 @@
-![Alt Text](https://cdn.modrinth.com/data/4ZLW5pnw/images/7da5de7386a4716509e35a3cccc00d1bbc2c6dc2.png) 
+![Alt Text](https://cdn.modrinth.com/data/RtpzBFUM/images/e8a98fa2ea8a499b9691d29ffd6e9d4992aad3fc.png) 
 ## ✨ Introduction to Actually Optimized
 Actually Optimized is a modpack that aims to improve performance without changing the vanilla experience. 
 Experience buttery-smooth gameplay, lightning-fast loading times, and a huge performance boost from your potato PC.
