@@ -9,3 +9,6 @@ Actually Optimized has recently started working on making releases for older and
 
 ## Where can I get help?
 If you have a problem with the modpack I can help you by  either joining my [discord server](https://discord.gg/FXA9ndFN) or by  opening an issue in  this  page, and we will try our best to help you.
+
+## How much FPS should I expect from this modpack?
+The FPS while using this modpack should vary because we have different PC specs. But while using this modpack my triples Optifine's FPS. If you want even better FPS I suggest checking out the [post-install](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install) section in the navigation tab. Learn more there.
