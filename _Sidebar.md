@@ -3,6 +3,7 @@
 - [Frequently Asked Questions](https://github.com/strxightz/actually-optimized/wiki/FAQ)
   - [I want to add a mod!](https://github.com/strxightz/actually-optimized/wiki/FAQ#i-want-to-add-a-mod)
   - [What is the best Minecraft version?](https://github.com/strxightz/actually-optimized/wiki/FAQ#what-is-the-best-version-to-use-with-actually-optimized)
+  - [How much FPS will I get?](https://github.com/strxightz/actually-optimized/wiki/FAQ#how-much-fps-should-i-expect-from-this-modpack)
 - [Installation](https://github.com/strxightz/actually-optimized/wiki/Installation)
 - [Post-install](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install)
   - [What is This?](https://github.com/strxightz/actually-optimized/wiki/Post%E2%80%90Install#-what-is-this)
