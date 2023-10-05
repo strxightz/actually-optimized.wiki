@@ -2,8 +2,11 @@
 It's most likely that I already know about that mod, and I'm probably not going to be adding it. If you want to suggest a mod, you can open an issue right here or join my [Discord server](https://discord.gg/vWu5kTrPqJ). Make sure it follows the next requirements:
 
 - Should be a performance mod. If you wanna suggest a mod it must be a performance mod as this modpack's main purpose is adding mods that helps improving the performance.
+
 - Doesn't change the vanilla behaviour. This modpack is supposed to be aa completely client-side modpack so mods such as: clumps, server core and etc... won't be added to the modpack. (If you're looking for a optifine alternative you should check out [Additive](https://modrinth.com/modpack/additive))
+
 - QoL (Quality of Life) mods most likely won't be added as this modpack's main purpose is adding mods that helps improving the performance. 
+
 - Should be compatible with the current mods or should atleast replace one of them in a better way.  The mod pack is focused around the mod Sodium, so be sure that the mod doesn't cause any compatibility issues. For example, mods that replace the rendering engine: Optifine, Canvas Renderer, Vulkan Renderer.
 
 ## What is the best Minecraft version to use with Actually Optimized?
